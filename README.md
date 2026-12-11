@@ -60,6 +60,7 @@ useradd dj && mkdir /home/dj && chown dj:dj /home/dj && mkdir /home/dj/tracks &&
 
 Copy configs and web files (for example, you can use another path to configs, but you need to change it in start command too):
 ```bash
+$ sudo mkdir -p /var/www
 $ sudo cp -R icecast2 /etc/icecast2
 $ sudo cp -R ninjam /etc/ninjam
 $ sudo cp -R ninjam-web /var/www/ninjam-web
